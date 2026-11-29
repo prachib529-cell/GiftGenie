@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GiftGenie - Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h2>GiftGenie.</h2>
+        <p>THE ART OF GIFTING</p>
+    </header>
+
+    <main>
+        <h1>Gift ideas for <span>{{ name }}</span></h1>
+        <p>Here are our top gift suggestions for them.</p>
+{% if message %}
+<div class="gift-message">
+    <h2>Your personal message ♡</h2>
+    <p>{{ message }}</p>
+</div>
+{% endif %}
+        <section class="results">
+
+            {% if recommendations %}
+
+                {% for gift in recommendations %}
+
+                    <div class="gift-card">
+                        <h2>{{ loop.index }}. {{ gift.name }}</h2>
+                        <p>Price: ₹{{ gift.price }}</p>
+                        <p>{{ gift.reason }}</p>
+                    </div>
+
+                {% endfor %}
+
+            {% else %}
+
+                <p>No gifts found. Try increasing your budget!</p>
+
+            {% endif %}
+
+        </section>
+
+        <a href="/">Find Another Gift ✧</a>
+
+    </main>
+
+    <footer> ✧ </footer>
+
+
+</body>
+</html>
+

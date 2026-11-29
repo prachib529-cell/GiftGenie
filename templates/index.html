@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GiftGenie</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h2>GiftGenie.</h2>
+    <p>THE ART OF GIFTING</p>
+</header>
+
+<main>
+    <p>A THOUGHTFUL WAY TO GIVE</p>
+    <h1>Find a gift that <i>feels just right.</i></h1>
+    <p>Tell us about someone special. We'll help you find something they'll love.</p>
+
+    <form action="/recommend" method="POST">
+
+        <h2>Let's get to know them.</h2>
+
+        <label>Recipient's Name</label>
+        <input type="text" name="name" placeholder="Enter their name" required>
+
+        <label>Age</label>
+        <input type="number" name="age" placeholder="e.g. 17" required>
+
+        <label>Relationship</label>
+        <select name="relationship" required>
+            <option value="">Choose relationship</option>
+            <option>Friend</option>
+            <option>Parent</option>
+            <option>Sibling</option>
+            <option>Teacher</option>
+        </select>
+
+        <label>Main Interests</label>
+        <div>
+            <label><input type="checkbox" name="interest" value="Art and Creativity"> Art</label>
+            <label><input type="checkbox" name="interest" value="Music"> Music</label>
+            <label><input type="checkbox" name="interest" value="Books and Reading"> Books</label>
+            <label><input type="checkbox" name="interest" value="Technology"> Technology</label>
+            <label><input type="checkbox" name="interest" value="Fashion"> Fashion</label>
+            <label><input type="checkbox" name="interest" value="Sports"> Sports</label>
+            <label><input type="checkbox" name="interest" value="Beauty and Self-care"> Self-care</label>
+            <label><input type="checkbox" name="interest" value="Cooking"> Cooking</label>
+            <label><input type="checkbox" name="interest" value="Travel"> Travel</label>
+            <label><input type="checkbox" name="interest" value="Photography"> Photography</label>
+            <label><input type="checkbox" name="interest" value="Gaming"> Gaming</label>
+            <label><input type="checkbox" name="interest" value="Nature"> Nature</label>
+        </div>
+
+        <label>Occasion</label>
+        <select name="occasion">
+            <option>Birthday</option>
+            <option>Farewell</option>
+            <option>Graduation</option>
+            <option>Christmas</option>
+            <option>Festival</option>
+            <option>Friendship Day</option>
+            <option>Mother's Day</option>
+            <option>Father's Day</option>
+            <option>No Occasion</option>
+        </select>
+
+        <label>Your Budget (₹)</label>
+        <input type="number" name="budget" placeholder="e.g. 1000" min="100" required>
+
+        <label>Gift Preference</label>
+        <select name="gift_type">
+            <option value="Useful">Useful</option>
+            <option value="Sentimental">Sentimental</option>
+            <option value="Personalised">Personalised</option>
+            <option value="Fun">Fun</option>
+            <option value="Creative">Creative</option>
+            <option value="Decorative">Decorative</option>
+            <option value="Experience">Experience</option>
+        </select>
+
+        <p>
+            </label>
+        </p>
+
+        <button type="submit">Find My Perfect Gift ✧</button>
+
+    </form>
+</main>
+
+<footer> ✧ ✧ ✧ ✧ ✧ ✧ ✧ ✧ ✧ ✧</footer>
+<div class="surprise-section">
+    <p>Not sure what to gift?</p>
+    <a href="/surprise" class="surprise-button">
+        ✨ Surprise Me
+    </a>
+</div>
+</body>
+</html>

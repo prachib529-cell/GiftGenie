@@ -1,0 +1,198 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f8f6f1;
+    color: #34383c;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 9%;
+    border-bottom: 1px solid #e8e5dc;
+}
+
+header h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+header p {
+    color: #829477;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+main {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    text-align: center;
+    line-height: 1.3;
+}
+
+h1 span {
+    color: #829477;
+    font-style: italic;
+}
+
+main > p {
+    text-align: center;
+    color: #888;
+    margin: 18px 0 35px;
+}
+
+form {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px #00000008;
+}
+
+form > label {
+    display: block;
+    margin: 20px 0 9px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input:not([type="checkbox"]),
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e5e5dc;
+    border-radius: 6px;
+    background: #fbfaf7;
+}
+
+select[multiple] {
+    height: 125px;
+}
+
+small {
+    color: #888;
+}
+
+.surprise {
+    font-weight: normal;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: #687d65;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #50664d;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #999;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 30px auto;
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    form {
+        padding: 22px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
+
+/* Gift result cards */
+.gift-card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #e8e5dc;
+}
+
+.gift-card h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 12px;
+    color: #687d65;
+}
+
+.gift-card p {
+    margin: 8px 0;
+}
+
+.results {
+    margin-top: 30px;
+}
+
+main a {
+    display: inline-block;
+    margin-top: 25px;
+    color: #687d65;
+    text-decoration: none;
+}
+.surprise-section {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.surprise-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 13px 30px;
+    background: #dce8f3;
+    color: #40566d;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: Georgia, serif;
+}
+
+.surprise-button:hover {
+    background: #c8d9e9;
+}
+.gift-message {
+    background: #edf3f9;
+    padding: 22px;
+    margin: 25px 0;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.gift-message h2 {
+    font-family: Georgia, serif;
+    color: #526b83;
+    margin-bottom: 12px;
+}
+
+.gift-message p {
+    color: #555;
+    font-style: italic;
+}
